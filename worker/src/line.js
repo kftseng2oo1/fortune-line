@@ -367,7 +367,7 @@ export function personaFlex(env, persona, facts, signText) {
     footer: {
       type: 'box', layout: 'horizontal', spacing: 'sm', contents: [
         { type: 'button', style: 'secondary', height: 'sm', action: { type: 'uri', label: '修改生日', uri: liffUrl(env) } },
-        { type: 'button', style: 'link', height: 'sm', action: { type: 'postback', label: '易經卜卦', data: 'action=iching', displayText: '易經卜卦' } }
+        { type: 'button', style: 'link', height: 'sm', action: { type: 'uri', label: '八字大師', uri: env.BAZI_APP_URL || 'https://kftseng2oo1.github.io/BaZe/' } }
       ]
     }
   };

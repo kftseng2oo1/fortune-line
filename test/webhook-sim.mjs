@@ -148,6 +148,7 @@ assert.match(pcs, /紫微人格特質/); assert.match(pcs, /格局基調/); asse
 assert.match(pcs, /生年四化/); assert.match(pcs, /♊ 雙子座・O 型/); assert.match(pcs, /三層人格/);
 const radar = pc.contents.contents[0].hero.url;
 assert.match(radar, /^https:\/\/.+\/radar\/\d+-\d+-\d+-\d+-\d+-\d+\.png$/);
+assert.deepEqual(pc.contents.contents[1].footer.contents[1].action, { type: 'uri', label: '八字大師', uri: 'https://kftseng2oo1.github.io/BaZe/' });
 // 雷達圖：第一次畫好存 KV，第二次直接取；網址不合法回 404
 const rp = new URL(radar).pathname;
 const img = await worker.fetch(new Request('https://w' + rp), env, ctx);
